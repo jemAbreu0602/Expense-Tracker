@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		2A1CDAAF2E4627C10076A9A1 /* SwiftUIFontIcon in Frameworks */ = {isa = PBXBuildFile; productRef = 2A1CDAAE2E4627C10076A9A1 /* SwiftUIFontIcon */; };
+		2A1CDABB2E46394A0076A9A1 /* Collections in Frameworks */ = {isa = PBXBuildFile; productRef = 2A1CDABA2E46394A0076A9A1 /* Collections */; };
+		2A1CDABE2E463A180076A9A1 /* SwiftUICharts in Frameworks */ = {isa = PBXBuildFile; productRef = 2A1CDABD2E463A180076A9A1 /* SwiftUICharts */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		2AFF75E62E461C1100A8C65E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +58,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2A1CDABE2E463A180076A9A1 /* SwiftUICharts in Frameworks */,
+				2A1CDABB2E46394A0076A9A1 /* Collections in Frameworks */,
+				2A1CDAAF2E4627C10076A9A1 /* SwiftUIFontIcon in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -72,12 +81,20 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		2A1CDAAD2E4627C10076A9A1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		2AFF75CF2E461C0E00A8C65E = {
 			isa = PBXGroup;
 			children = (
 				2AFF75DA2E461C0E00A8C65E /* ExpenseTracker */,
 				2AFF75E82E461C1100A8C65E /* ExpenseTrackerTests */,
 				2AFF75F22E461C1200A8C65E /* ExpenseTrackerUITests */,
+				2A1CDAAD2E4627C10076A9A1 /* Frameworks */,
 				2AFF75D92E461C0E00A8C65E /* Products */,
 			);
 			sourceTree = "<group>";
@@ -112,6 +129,9 @@
 			);
 			name = ExpenseTracker;
 			packageProductDependencies = (
+				2A1CDAAE2E4627C10076A9A1 /* SwiftUIFontIcon */,
+				2A1CDABA2E46394A0076A9A1 /* Collections */,
+				2A1CDABD2E463A180076A9A1 /* SwiftUICharts */,
 			);
 			productName = ExpenseTracker;
 			productReference = 2AFF75D82E461C0E00A8C65E /* ExpenseTracker.app */;
@@ -195,6 +215,11 @@
 			);
 			mainGroup = 2AFF75CF2E461C0E00A8C65E;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2AFF76152E4626A600A8C65E /* XCRemoteSwiftPackageReference "SwiftUIFontIcon" */,
+				2A1CDAB92E4639360076A9A1 /* XCRemoteSwiftPackageReference "swift-collections" */,
+				2A1CDABC2E463A180076A9A1 /* XCRemoteSwiftPackageReference "ChartView" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 2AFF75D92E461C0E00A8C65E /* Products */;
 			projectDirPath = "";
@@ -550,6 +575,51 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		2A1CDAB92E4639360076A9A1 /* XCRemoteSwiftPackageReference "swift-collections" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apple/swift-collections.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.2.1;
+			};
+		};
+		2A1CDABC2E463A180076A9A1 /* XCRemoteSwiftPackageReference "ChartView" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppPear/ChartView";
+			requirement = {
+				kind = exactVersion;
+				version = "2.0.0-beta.2";
+			};
+		};
+		2AFF76152E4626A600A8C65E /* XCRemoteSwiftPackageReference "SwiftUIFontIcon" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/huybuidac/SwiftUIFontIcon";
+			requirement = {
+				kind = exactVersion;
+				version = 2.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2A1CDAAE2E4627C10076A9A1 /* SwiftUIFontIcon */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2AFF76152E4626A600A8C65E /* XCRemoteSwiftPackageReference "SwiftUIFontIcon" */;
+			productName = SwiftUIFontIcon;
+		};
+		2A1CDABA2E46394A0076A9A1 /* Collections */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2A1CDAB92E4639360076A9A1 /* XCRemoteSwiftPackageReference "swift-collections" */;
+			productName = Collections;
+		};
+		2A1CDABD2E463A180076A9A1 /* SwiftUICharts */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2A1CDABC2E463A180076A9A1 /* XCRemoteSwiftPackageReference "ChartView" */;
+			productName = SwiftUICharts;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 2AFF75D02E461C0E00A8C65E /* Project object */;
 }
